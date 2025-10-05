@@ -24,3 +24,11 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+.futuristic-frame {
+  clip-path: polygon(
+    8% 0%, 92% 0%, 100% 8%, 100% 92%,
+    92% 100%, 8% 100%, 0% 92%, 0% 8%
+  );
+  border: 2px solid #9333ea; /* Tailwind purple-600 */
+  background: linear-gradient(145deg, #3b0764, #581c87);
+}
